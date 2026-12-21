@@ -1,0 +1,103 @@
+{
+  "slug": "politica-relacionamento-clientes-consorcio-bcb-155-crm",
+  "title": "Relacionamento com clientes no consórcio: BCB 155 e o CRM",
+  "meta_description": "A Resolução BCB 155 exige política de relacionamento com clientes das administradoras de consórcio. Veja o que muda no atendimento e como o CRM ajuda.",
+  "dek": "Desde março de 2024, administradoras de consórcio respondem a regras de relacionamento com clientes do Banco Central. O que isso exige na rotina comercial e como documentar.",
+  "pillar": "Mundo do consórcio",
+  "keyword": "relacionamento com clientes consórcio",
+  "date": "2026-12-21",
+  "read_min": 7,
+  "tldr": "A Resolução BCB 155/2021 obriga administradoras de consórcio a ter política institucional de relacionamento com clientes, e desde 1º de março de 2024 isso vale para o setor. Na prática, atendimento, registro de contatos e tratamento de reclamações precisam ser rastreáveis. Um CRM organiza essa evidência no dia a dia.",
+  "sections": [
+    {
+      "h2": "O que a Resolução BCB 155 exige das administradoras de consórcio?",
+      "answer": "A Resolução BCB 155, de outubro de 2021, define princípios e procedimentos de relacionamento com clientes e usuários. Ela obriga administradoras de consórcio e instituições de pagamento a elaborar e implementar uma política institucional de relacionamento, com regras claras para o atendimento.",
+      "image_query": "bank compliance documents desk office",
+      "image_alt": "Mesa de escritório com documentos de compliance e política de atendimento ao cliente",
+      "paras": [
+        "O relacionamento com o cliente deixou de ser apenas uma questão de boa prática comercial e virou tema regulatório. A Resolução BCB nº 155, de 14 de outubro de 2021, trata dos princípios e procedimentos que devem orientar a relação entre instituições financeiras e seus clientes e usuários. Segundo o texto vigente, as administradoras de consórcio e as instituições de pagamento autorizadas pelo Banco Central ficam obrigadas a elaborar e implementar uma política institucional de relacionamento.",
+        "Em termos simples: não basta atender bem de forma intuitiva. A administradora precisa ter por escrito como trata o cliente, quais são os canais, como as informações são prestadas e como as demandas são acompanhadas. E precisa ser capaz de mostrar que a política sai do papel e acontece na rotina.",
+        "A inclusão das administradoras de consórcio nesse rol veio pela Resolução BCB nº 368, de 25 de janeiro de 2024, com efeitos a partir de 1º de março de 2024, conforme a versão consolidada da norma no portal de normativos do Banco Central. Ou seja, o tema já não é novidade, mas muita operação ainda trata o assunto como responsabilidade exclusiva do jurídico ou da ouvidoria.",
+        "Esse é o ponto central deste artigo: a política de relacionamento é escrita pela área de compliance, mas é executada todos os dias pelo time comercial e de atendimento. É no WhatsApp, no telefone e no e-mail que o cliente recebe, ou não recebe, a informação correta. Por isso a conversa interessa a quem gerencia equipe de vendas, não só a quem cuida de regulação.",
+        "Importante: este texto é uma leitura operacional, não parecer jurídico. A interpretação exata de cada artigo deve ser confirmada com o jurídico da administradora e no texto consolidado em normativos.bcb.gov.br."
+      ]
+    },
+    {
+      "h2": "Por que o time comercial é peça central na política de relacionamento?",
+      "answer": "Porque é o time comercial que fala com o cliente primeiro. Oferta, esclarecimento de taxas, condições do grupo e promessas implícitas nascem na conversa de venda. Se essa conversa não segue um padrão e não deixa registro, a política institucional existe só no papel.",
+      "paras": [
+        "No consórcio, a venda é uma conversa consultiva. O consultor explica carta de crédito, taxa de administração, fundo de reserva, funcionamento de lance e sorteio. Cada uma dessas explicações é um ponto de risco: se for imprecisa, o cliente forma uma expectativa errada, e a reclamação aparece meses depois.",
+        "Por isso, uma política de relacionamento eficaz começa por padronizar o que é dito. Isso não significa engessar o vendedor com um roteiro robótico. Significa garantir que as informações obrigatórias sejam sempre apresentadas, que o cliente receba as condições por escrito e que termos como contemplação nunca sejam tratados como certeza. Consórcio não é investimento, e nenhuma data de contemplação pode ser prometida.",
+        "Há três hábitos que separam operações organizadas das que vivem apagando incêndio:",
+        "Quando esses hábitos estão em vigor, o time ganha duas coisas: velocidade no dia a dia, porque ninguém precisa reconstruir o histórico do cliente a cada contato, e segurança, porque há evidência de que a informação correta foi entregue."
+      ],
+      "list": [
+        "Registro único: toda interação com o cliente, em qualquer canal, fica ligada ao mesmo cadastro, com data, responsável e resumo.",
+        "Informação padronizada: materiais e mensagens-padrão aprovados pelo compliance, usados por todos os consultores.",
+        "Prazo de retorno definido: toda demanda tem responsável e prazo, com alerta quando está parada."
+      ]
+    },
+    {
+      "h2": "Como tratar reclamações e a ouvidoria no dia a dia da operação?",
+      "answer": "A ouvidoria é o componente organizacional que atua como canal de comunicação entre a administradora e seus clientes, inclusive na mediação de conflitos, conforme a Resolução BCB 28/2020. Mas a maioria das reclamações nasce no atendimento comum, antes de chegar a ela.",
+      "image_query": "customer service headset support team",
+      "image_alt": "Equipe de atendimento ao cliente com headsets tratando demandas",
+      "paras": [
+        "A Resolução BCB nº 28, de 2020, trata do componente organizacional de ouvidoria das instituições de pagamento e administradoras de consórcio. Pela norma, a ouvidoria funciona como canal de comunicação entre a instituição e seus clientes, inclusive na mediação de conflitos. É a última instância interna, não a primeira.",
+        "Na prática, a maior parte das insatisfações começa muito antes: uma dúvida sobre a data da assembleia que ficou sem resposta, um boleto que o cliente não entendeu, uma mudança de condição que ninguém comunicou. Quando o primeiro contato resolve, a ouvidoria nem é acionada. Quando não resolve, o histórico bem registrado faz toda a diferença na hora de apurar o que aconteceu.",
+        "Uma boa rotina de tratamento de demandas tem quatro etapas: registrar a solicitação no momento em que ela chega, classificar por tipo (dúvida, solicitação, reclamação), definir responsável e prazo, e fechar com retorno ao cliente. O fechamento é a etapa mais esquecida, e é justamente a que mostra ao cliente que ele foi ouvido.",
+        "Vale também olhar os dados de reclamação como inteligência comercial. Se muitas demandas tratam do mesmo assunto, como dúvida sobre taxa ou sobre o funcionamento do lance, o problema provavelmente está na explicação inicial da venda. Corrigir o script de atendimento custa menos que responder dezenas de reclamações iguais.",
+        "Sem uma ferramenta que centralize essas informações, o gestor depende da memória de cada atendente e de planilhas paralelas. É nesse ponto que um CRM, como o que a Consorflow oferece às operações de consórcio, deixa de ser apenas uma ferramenta de vendas e vira a base de evidência do atendimento. Se quiser entender como isso se organiza, veja as <a href=\"/#funcionalidades\">funcionalidades de gestão de leads e atendimento do CRM</a>."
+      ]
+    },
+    {
+      "h2": "Como o CRM ajuda a comprovar o relacionamento com o cliente?",
+      "answer": "O CRM concentra em um só lugar o histórico de conversas, as condições apresentadas, os prazos de retorno e os responsáveis. Esse registro transforma a política institucional em evidência verificável, o que facilita auditorias internas, a apuração de reclamações e a gestão da equipe.",
+      "image_query": "business analytics dashboard meeting",
+      "image_alt": "Gestores analisando painel de indicadores de atendimento em reunião",
+      "paras": [
+        "Comprovar que a política de relacionamento é cumprida exige memória organizacional. Se o cliente conversou com três consultores em quatro meses, quem assume o contato precisa saber o que foi dito, o que foi prometido e o que ficou pendente. Sem isso, a empresa repete perguntas, contradiz informações e perde a confiança do cliente.",
+        "Um CRM voltado ao consórcio resolve isso ao reunir, na linha do tempo do cliente, as mensagens de WhatsApp, as ligações registradas, as propostas enviadas e as tarefas de follow-up. O gestor consegue filtrar por prazo vencido, por demanda aberta ou por consultor, e age antes que o problema vire reclamação formal.",
+        "Há ainda um ganho de produtividade que se soma ao de conformidade. Quando o histórico está no sistema, o consultor não perde tempo reconstruindo contexto, e a primeira resposta ao cliente sai mais rápido. Isso se conecta diretamente ao que mostramos em <a href=\"/blog/tempo-de-resposta-lead-consorcio/\">tempo de resposta ao lead no consórcio</a>: velocidade e organização andam juntas.",
+        "Algumas funções do CRM são especialmente úteis para esse fim:",
+        "Nenhuma ferramenta substitui a decisão humana nem a orientação do jurídico. O que o CRM faz é tirar a operação do improviso e dar ao gestor visibilidade. Para quem quer ver como isso funciona em uma operação de consórcio, os <a href=\"/#planos\">planos da Consorflow</a> mostram o que cada nível de equipe pode usar."
+      ],
+      "list": [
+        "Linha do tempo única do cliente, com todos os canais de contato.",
+        "Tarefas e lembretes com prazo e responsável, para nenhuma demanda ficar parada.",
+        "Modelos de mensagem padronizados, aprovados pelo compliance.",
+        "Relatórios de demandas abertas, tempo de resposta e motivos mais frequentes de contato."
+      ]
+    },
+    {
+      "h2": "Por onde a administradora ou corretora deve começar?",
+      "answer": "Comece mapeando os canais de contato e quem responde por cada um. Depois padronize as informações obrigatórias, defina prazos de retorno, centralize o registro em um único sistema e revise o processo com o jurídico. Pequenos passos consistentes valem mais que um grande projeto parado.",
+      "paras": [
+        "Quem ainda não estruturou o assunto não precisa resolver tudo de uma vez. Uma sequência realista, que cabe em um trimestre, ajuda a sair da estaca zero.",
+        "O primeiro passo é o diagnóstico: listar todos os canais por onde o cliente fala com a empresa (WhatsApp, telefone, e-mail, redes sociais, site) e descobrir onde os registros ficam. É comum encontrar conversas importantes apenas no celular pessoal de um consultor, o que é um risco operacional claro.",
+        "O segundo passo é a padronização. Com o jurídico, defina quais informações nunca podem faltar na conversa de venda e crie mensagens-padrão. Inclua a regra de ouro do setor: nunca prometer contemplação nem qualquer tipo de retorno, e deixar claro que consórcio é uma forma de compra planejada, não um investimento.",
+        "O terceiro passo é a centralização. Escolha um sistema onde todo contato é registrado, e combine com a equipe que o que não está no sistema não aconteceu. Parece rígido, mas é o que dá confiança à gestão e protege o próprio consultor, que passa a ter histórico para se defender.",
+        "O quarto passo é a revisão periódica. Reserve um momento mensal para olhar os indicadores: tempo médio de primeiro retorno, demandas abertas há mais de X dias, assuntos mais recorrentes. O que aparece nesses números orienta treinamento e ajustes no script.",
+        "Por fim, vale conectar o assunto ao seu volume. Em um setor que, segundo a ABAC, passou de 14 milhões de participantes ativos em 2026, cada ponto de fricção no atendimento se multiplica. A Consorflow foi desenhada para organizar essa rotina comercial, do lead ao pós-venda, em um só lugar. Se faz sentido para a sua operação, conheça a plataforma em <a href=\"/\">consorflow.com</a> e converse com o time."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Administradoras de consórcio precisam ter política de relacionamento com clientes?",
+      "a": "Sim. A Resolução BCB 155/2021 obriga administradoras de consórcio e instituições de pagamento a elaborar e implementar política institucional de relacionamento com clientes e usuários. A inclusão das administradoras de consórcio passou a valer em 1º de março de 2024, segundo a versão consolidada da norma."
+    },
+    {
+      "q": "A política de relacionamento é responsabilidade só do jurídico?",
+      "a": "Não. O jurídico e o compliance redigem e revisam a política, mas quem a executa é o time de vendas e atendimento, no contato diário com o cliente. Por isso a gestão comercial precisa conhecer as regras e ter ferramentas para registrar e acompanhar cada interação."
+    },
+    {
+      "q": "O que é a ouvidoria de uma administradora de consórcio?",
+      "a": "É o componente organizacional que atua como canal de comunicação entre a administradora e seus clientes, inclusive na mediação de conflitos, conforme a Resolução BCB 28/2020. Ela funciona como instância interna de apoio quando o atendimento comum não resolve a demanda do cliente."
+    },
+    {
+      "q": "Um CRM garante conformidade com as normas do Banco Central?",
+      "a": "Não por si só. O CRM é uma ferramenta que organiza registros, prazos e responsáveis, facilitando a execução e a comprovação da política de relacionamento. A conformidade depende de processos bem definidos, treinamento da equipe e orientação do jurídico da administradora."
+    }
+  ]
+}
